@@ -29,6 +29,22 @@ window.VENTA = {
       estado: "disponible"
     },
     {
+      carpeta: "mesa-dj",
+      titulo: "Mesa para DJ con 2 bandejas",
+      categoria: "Audio",
+      precio: 220000,
+      condicion: "Usada, excelentes condiciones",
+      descripcion: "Mesa de metal con dos bandejas para notebook o monitores y altura regulable. Va completa, con los elásticos de cada bandeja.",
+      detalles: [
+        "Tabla de 1 m de largo x 40 cm de ancho, con borde de 8 cm",
+        "7 alturas para regular",
+        "Incluye las 2 bandejas y sus elásticos",
+        "Tiene stickers de nuestro negocio, es solo estético"
+      ],
+      fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"],
+      estado: "disponible"
+    },
+    {
       carpeta: "luces-fiesta",
       titulo: "Combo de luces para fiesta",
       categoria: "Luces",
