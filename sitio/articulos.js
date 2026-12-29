@@ -70,6 +70,39 @@ window.VENTA = {
       estado: "disponible"
     },
     {
+      carpeta: "auriculares-jbl-tune-500",
+      titulo: "Auriculares JBL Tune 500",
+      categoria: "Audio",
+      precio: 90000,
+      condicion: "Usados, excelente estado",
+      descripcion: "Auriculares con cable y micrófono. Tienen almohadillas nuevas y van con las originales en la caja.",
+      detalles: ["Almohadillas nuevas ya colocadas", "Incluye las almohadillas originales", "Plegables, en su caja"],
+      fotos: ["2.jpg", "1.jpg", "3.jpg", "4.jpg"],
+      estado: "disponible"
+    },
+    {
+      carpeta: "gazebo-3x3",
+      titulo: "Gazebo impermeable 3x3 blanco",
+      categoria: "Exterior",
+      precio: 89999,
+      condicion: "Nuevo",
+      descripcion: "Gazebo blanco impermeable de 3 x 3 metros para patio, jardín o eventos.",
+      detalles: ["3 m de ancho, 3 m de largo y 3 m de alto", "Tela de rafia", "Armazón de acero", "Imágenes ilustrativas"],
+      fotos: ["2.jpg", "3.jpg", "1.jpg"],
+      estado: "disponible"
+    },
+    {
+      carpeta: "tripode-venetian",
+      titulo: "Trípode para bafle Venetian SP-19A",
+      categoria: "Audio",
+      precio: 79999,
+      condicion: "",
+      descripcion: "Pie de aluminio para bafle, regulable hasta 2 metros. Liviano para llevar a eventos.",
+      detalles: ["Soporta hasta 80 kg", "Altura regulable, máximo 2 m", "Pesa 2,1 kg"],
+      fotos: ["1.jpg", "2.jpg"],
+      estado: "disponible"
+    },
+    {
       carpeta: "qposket-tanjiro-nezuko",
       titulo: "Q Posket Tanjiro y Nezuko Kamado",
       categoria: "Coleccionables",

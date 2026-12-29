@@ -143,7 +143,7 @@ function dibujar(cat) {
         <div class="tira">${a.fotos.map((f, j) => `<button data-ver aria-label="Ver ${esc(a.titulo)}, ${j + 1} de ${a.fotos.length}">${esVideo(f)
           ? `<video src="${ruta(a, f)}" muted loop playsinline preload="metadata"></video>`
           : `<img src="${ruta(a, f)}" alt="" loading="${i > 2 || j ? 'lazy' : 'eager'}">`}</button>`).join('')}</div>
-        <p class="etiqueta">${esc(etiqueta(a))}</p>
+        ${etiqueta(a) ? `<p class="etiqueta">${esc(etiqueta(a))}</p>` : ''}
         ${a.fotos.length > 1 ? `<div class="puntos">${a.fotos.map((f, j) => `<i class="${j ? '' : 'ya'}"></i>`).join('')}</div>` : ''}
       </div>
       <p class="precio">${pesos(a.precio)}</p>
