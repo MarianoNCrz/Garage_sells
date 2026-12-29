@@ -2,7 +2,7 @@
 
 Página simple, sin instalación ni dependencias. Netlify publica la carpeta `sitio/`.
 
-- `sitio/articulos.js`: artículos, precios, WhatsApp y zona. Es lo único que se toca en el día a día.
+- `sitio/articulos.js`: artículos, precios, contactos de WhatsApp y zona. Es lo único que se toca en el día a día.
 - `sitio/fotos/<artículo>/`: las fotos de cada artículo, numeradas.
 - `pendientes/`: fotos listas de cosas que todavía no tienen precio. No se publican en la página.
 

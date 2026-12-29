@@ -24,7 +24,7 @@ a,button{font:inherit;color:inherit}
 
 header{background:var(--amarillo);padding-block:clamp(36px,7vw,84px) clamp(30px,5vw,60px)}
 h1{font-size:clamp(50px,13.2vw,164px);line-height:1;margin:0;letter-spacing:-.02em}
-header p{font-size:clamp(18px,2.2vw,23px);line-height:1.4;max-width:34em;margin:26px 0 0;font-weight:500}
+header p{font-size:clamp(18px,2.2vw,23px);line-height:1.4;max-width:34em;margin:26px 0 0;font-weight:500;text-wrap:balance}
 
 nav{display:flex;flex-wrap:wrap;gap:8px;padding-top:28px}
 nav:empty{display:none}
@@ -48,9 +48,10 @@ h2{font-size:clamp(23px,2.5vw,30px);line-height:1.12;margin:20px 0 6px;text-wrap
 article p{margin:0 0 10px;max-width:60ch}
 ul{margin:0 0 12px;padding-left:20px;color:var(--gris)}
 li::marker{color:var(--rosa)}
-.quiero{display:inline-flex;align-items:center;min-height:50px;margin-top:8px;padding:0 24px;background:var(--tinta);color:#fff;border-radius:99px;font-weight:650;text-decoration:none}
+.quiero{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:var(--tinta);color:#fff;border-radius:99px;font-weight:650;text-decoration:none}
 a.quiero:hover{background:#38299c}
-.quiero.falta{background:none;color:var(--tinta);border:2px dashed var(--tinta);font-weight:500;line-height:1.25;padding:8px 20px}
+article .consulta{margin:16px 0 8px;font-weight:650}
+.contactos{display:flex;flex-wrap:wrap;gap:10px}
 .sello{position:absolute;z-index:1;right:12px;top:14px;background:var(--rosa);font-weight:750;padding:8px 16px;margin:0}
 .vendido .tira{filter:grayscale(1);opacity:.5}
 .vendido .precio{text-decoration:line-through;background:#e4e2ef}
@@ -114,9 +115,9 @@ function carrusel(tira, caja) {
 
 function boton(a) {
   if (a.estado === 'vendido') return '';
-  if (!V.whatsapp) return '<span class="quiero falta">Falta cargar el número de WhatsApp</span>';
   const t = `Hola! Me interesa: ${a.titulo} (${pesos(a.precio)}). ¿Sigue disponible?`;
-  return `<a class="quiero" href="https://wa.me/${esc(V.whatsapp)}?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">Me interesa</a>`;
+  return `<p class="consulta">¿Te interesa? Escribinos por WhatsApp:</p><div class="contactos">${V.contactos.map(c =>
+    `<a class="quiero" href="https://wa.me/${esc(c.whatsapp)}?text=${encodeURIComponent(t.replace('Hola!', `Hola ${c.nombre}!`))}" target="_blank" rel="noopener" aria-label="Escribirle a ${esc(c.nombre)} por ${esc(a.titulo)}">${esc(c.nombre)}</a>`).join('')}</div>`;
 }
 
 function dibujar(cat) {
@@ -159,7 +160,7 @@ if (V.articulos.length > 8 && cats.length > 1) {
     dibujar(e.target === $('filtros').firstChild ? '' : e.target.textContent);
   };
 }
-if (V.zona) $('intro').textContent += ` Se retira en ${V.zona}.`;
+if (V.zona) $('intro').textContent += ` Retiro en ${V.zona}, dirección a coordinar.`;
 dibujar('');
 
 $('lista').addEventListener('click', e => {

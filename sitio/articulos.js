@@ -2,8 +2,12 @@
 // estado: "disponible", "reservado" o "vendido"
 // fotos: van en sitio/fotos/<carpeta>/ y se muestran en este orden
 window.VENTA = {
-  whatsapp: "",   // con código de país y sin signos, por ejemplo 5493810000000
-  zona: "",       // por ejemplo "Barrio Norte". No pongas la dirección exacta.
+  // whatsapp: 549 + característica + número, sin signos ni espacios
+  contactos: [
+    { nombre: "Mariano", whatsapp: "5493816129812" },
+    { nombre: "Sosó", whatsapp: "5493813531734" }
+  ],
+  zona: "Barrio Sur",   // no pongas la dirección exacta
 
   articulos: [
     {
@@ -18,7 +22,8 @@ window.VENTA = {
         "3 canales: micrófono o línea, línea y Bluetooth",
         "Entradas XLR y plug",
         "Respuesta de 52 Hz a 18 kHz",
-        "El trípode es regulable y soporta hasta 25 kg"
+        "El trípode es regulable y soporta hasta 25 kg",
+        "Detalle solo estético: tiene una hendidura en la malla metálica"
       ],
       fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg", "7.jpg"],
       estado: "disponible"
