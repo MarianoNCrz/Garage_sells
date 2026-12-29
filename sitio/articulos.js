@@ -55,6 +55,22 @@ window.VENTA = {
       estado: "disponible"
     },
     {
+      carpeta: "bolso-twt-grv6",
+      titulo: "Bolso acolchado TWT Bags para DDJ-GRV6 y DDJ-1000",
+      categoria: "Audio",
+      precio: 130000,
+      condicion: "Usado, excelentes condiciones",
+      descripcion: "Bolso para controlador DJ con interior acolchado y bolsillo grande para la notebook. Lo usamos con una DDJ-GRV6 y entra perfecto.",
+      detalles: [
+        "Interior con espuma de protección",
+        "Compartimento aparte para notebook",
+        "Manijas y correa para el hombro",
+        "No incluye el controlador"
+      ],
+      fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg"],
+      estado: "disponible"
+    },
+    {
       carpeta: "consola-apogee",
       titulo: "Consola mixer Apogee Alive 4 USB",
       categoria: "Audio",
@@ -85,9 +101,9 @@ window.VENTA = {
       titulo: "Gazebo impermeable 3x3 blanco",
       categoria: "Exterior",
       precio: 89999,
-      condicion: "Nuevo",
+      condicion: "Nuevo, sin uso",
       descripcion: "Gazebo blanco impermeable de 3 x 3 metros para patio, jardín o eventos.",
-      detalles: ["3 m de ancho, 3 m de largo y 3 m de alto", "Tela de rafia", "Armazón de acero", "Imágenes ilustrativas"],
+      detalles: ["Solo se abrió para revisar que esté completo", "3 m de ancho, 3 m de largo y 3 m de alto", "Tela de rafia", "Armazón de acero", "Imágenes ilustrativas"],
       fotos: ["2.jpg", "3.jpg", "1.jpg"],
       estado: "disponible"
     },
@@ -96,7 +112,7 @@ window.VENTA = {
       titulo: "Trípode para bafle Venetian SP-19A",
       categoria: "Audio",
       precio: 79999,
-      condicion: "",
+      condicion: "Usado, en perfectas condiciones",
       descripcion: "Pie de aluminio para bafle, regulable hasta 2 metros. Liviano para llevar a eventos.",
       detalles: ["Soporta hasta 80 kg", "Altura regulable, máximo 2 m", "Pesa 2,1 kg"],
       fotos: ["1.jpg", "2.jpg"],
