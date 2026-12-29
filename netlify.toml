@@ -1,0 +1,4 @@
+[build]
+  publish = "sitio"
+  # Completa la dirección del sitio para que WhatsApp muestre la foto al compartir el link
+  command = "sed -i \"s|__URL__|$URL|g\" sitio/index.html"
