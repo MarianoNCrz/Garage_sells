@@ -41,7 +41,7 @@ window.VENTA = {
         "Incluye las 2 bandejas y sus elásticos",
         "Tiene stickers de nuestro negocio, es solo estético"
       ],
-      fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"],
+      fotos: ["1.jpg", "4.jpg", "5.jpg", "3.jpg", "2.jpg"],
       estado: "disponible"
     },
     {
