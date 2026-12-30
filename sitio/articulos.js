@@ -90,11 +90,11 @@ window.VENTA = {
     },
     {
       carpeta: "bolso-twt-grv6",
-      titulo: "Bolso acolchado TWT Bags para DDJ-GRV6 y DDJ-1000",
+      titulo: "Bolso TWT Bags para DDJ-GRV6, DDJ-FLX6 y DDJ-1000",
       categoria: "Audio",
       precio: 200000,
       condicion: "Usado, excelentes condiciones",
-      descripcion: "Bolso para controlador DJ con interior acolchado y bolsillo grande para la notebook. Lo usamos con una DDJ-GRV6 y entra perfecto.",
+      descripcion: "Bolso para controlador DJ con interior acolchado y bolsillo grande para la notebook. Lo usamos con una DDJ-GRV6 y entra perfecto. También es apto para la DDJ-FLX6 de Pioneer.",
       detalles: [
         "Interior con espuma de protección",
         "Compartimento aparte para notebook",
