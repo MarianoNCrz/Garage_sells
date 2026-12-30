@@ -29,6 +29,23 @@ window.VENTA = {
       estado: "disponible"
     },
     {
+      carpeta: "camara-6k",
+      titulo: "Cámara deportiva 6K con doble pantalla",
+      categoria: "Tecnología",
+      precio: 300000,
+      condicion: "Usada, excelentes condiciones",
+      descripcion: "Cámara de acción con wifi y estabilizador de imagen. Tiene una pantalla atrás y otra adelante, para verte mientras filmás.",
+      detalles: [
+        "Video 6K a 30 fps y 4K a 60 fps",
+        "Estabilización electrónica (EIS)",
+        "Wifi",
+        "Entrada USB-C, salida de video y ranura para tarjeta de memoria",
+        "Va con caja y los accesorios de las fotos"
+      ],
+      fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg"],
+      estado: "disponible"
+    },
+    {
       carpeta: "mesa-dj",
       titulo: "Mesa para DJ con 2 bandejas",
       categoria: "Audio",
@@ -153,6 +170,37 @@ window.VENTA = {
       condicion: "Nueva",
       descripcion: "Pulsera inteligente negra, en su caja, con manual y cable de carga.",
       detalles: [],
+      fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"],
+      estado: "disponible"
+    },
+    {
+      carpeta: "mesa-notebook",
+      titulo: "Mesa plegable para notebook con cooler",
+      categoria: "Tecnología",
+      precio: 60000,
+      condicion: "Usada, excelentes condiciones",
+      descripcion: "Mesa para usar la notebook en la cama, el sillón o el escritorio. Tiene cooler y apoyo para el mouse.",
+      detalles: [
+        "2 ventiladores para refrigerar la notebook",
+        "Patas articuladas para regular la altura y la inclinación",
+        "Apoyo para el mouse desmontable",
+        "2 topes para que la notebook no se deslice"
+      ],
+      fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg"],
+      estado: "disponible"
+    },
+    {
+      carpeta: "mesa-camping",
+      titulo: "Mesa plegable de aluminio para camping",
+      categoria: "Exterior",
+      precio: 50000,
+      condicion: "Usada, excelentes condiciones",
+      descripcion: "Mesa gris ultraliviana para camping, jardín o balcón. Se desarma y entra en su bolso.",
+      detalles: [
+        "Marca Klatter, modelo 60C04F",
+        "Tapa de aluminio enrollable y patas plegables",
+        "Va con bolso de transporte y caja"
+      ],
       fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"],
       estado: "disponible"
     }
