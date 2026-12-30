@@ -40,7 +40,8 @@ window.VENTA = {
         "Estabilización electrónica (EIS)",
         "Wifi",
         "Entrada USB-C, salida de video y ranura para tarjeta de memoria",
-        "Va con caja y los accesorios de las fotos"
+        "Va con caja y todos los accesorios de las fotos",
+        "No incluye tarjeta de memoria"
       ],
       fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg"],
       estado: "disponible"
@@ -202,6 +203,22 @@ window.VENTA = {
         "Va con bolso de transporte y caja"
       ],
       fotos: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"],
+      estado: "disponible"
+    },
+    {
+      carpeta: "caloventor",
+      titulo: "Caloventor Star Trak STC122, 2000 W",
+      categoria: "Hogar",
+      precio: 20000,
+      condicion: "Usado, funciona, con un detalle en el plástico",
+      descripcion: "Caloventor blanco con 2 velocidades y termostato. Funciona, pero tiene una parte del plástico derretida por el uso.",
+      detalles: [
+        "2000 W, 2 velocidades y termostato regulable",
+        "Se puede usar vertical u horizontal",
+        "El plástico está derretido al costado de la rejilla, se ve en la segunda foto",
+        "Recomendamos hacerlo revisar por un técnico antes de usarlo"
+      ],
+      fotos: ["1.jpg", "3.jpg", "2.jpg"],
       estado: "disponible"
     }
   ]
